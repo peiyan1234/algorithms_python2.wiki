@@ -1,0 +1,6 @@
+Welcome to the algorithms_python2 wiki!
+
+Here I organize all the algorithms or data structures I have practiced by exploiting python2.7.
+
+Binary search, Arrays and Linked lists, Recursion, Quick sort, Hash tables, Breadth-first search,
+Dijkstra's algorithm, Greedy algorithms, Dynamic programming, K-nearest neighbors, etc.
